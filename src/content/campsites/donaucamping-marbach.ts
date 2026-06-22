@@ -35,7 +35,7 @@ const donaucampingMarbach: CampsiteConfig = {
     {
       title: "Eigener Sportboothafen",
       text: "Unser Sportboothafen bietet 50 Liegeplätze, Gästestege und eine Slipanlage direkt am Platz.",
-      image: { src: `${IMG}/activity-0e3e319e01.webp`, alt: "Sportboothafen mit Motorbooten am Donau Camping Marbach" },
+      image: { src: `${IMG}/gallery-ee541221c1.webp`, alt: "Sportboothafen am Donau Camping Marbach mit Motorbooten und Segelbooten" },
     },
     {
       title: "Am Donauradweg",
@@ -69,7 +69,7 @@ const donaucampingMarbach: CampsiteConfig = {
   },
 
   breather: {
-    image: { src: `${IMG}/gallery-d4210b3ca9.webp`, alt: "Goldene Abendsonne über den Wohnmobilen am Donau Camping Marbach" },
+    image: { src: `${IMG}/gallery-e91eae7469.webp`, alt: "Goldener Sonnenuntergang über der Donau direkt vom Stellplatz am Donau Camping Marbach" },
     line: "Sonnenaufgang und Sonnenuntergang, beide direkt über dem Wasser.",
   },
 
@@ -120,7 +120,7 @@ const donaucampingMarbach: CampsiteConfig = {
         name: "Haus Wachau",
         kind: "Ferienhaus · 4–6 Personen",
         text: "Zwei Schlafzimmer, Wohnküche und Schlafsofas für bis zu sechs Gäste — voll ausgestattet direkt am Fluss.",
-        image: { src: `${IMG}/gallery-9189f773df.webp`, alt: "Ferienhaus mit überdachter Terrasse direkt an der Donau" },
+        image: { src: `${IMG}/gallery-328c5842d6.webp`, alt: "Terrasse des Ferienhauses am Donau Camping Marbach mit Blick auf die Donau" },
         priceFrom: 105,
         features: ["2 Schlafzimmer", "Wohnküche", "freies WLAN & SAT-TV", "ab 3 Nächten"],
       },
@@ -198,8 +198,8 @@ const donaucampingMarbach: CampsiteConfig = {
     moreCount: 20,
     images: [
       { src: `${IMG}/gallery-cc2733b033.webp`, alt: "Sommerlicher Blick über Empfang und Stellplätze zur Donau" },
-      { src: `${IMG}/gallery-a759f23c53.webp`, alt: "Eingang und Rezeptionsgebäude des Donau Camping Marbach" },
-      { src: `${IMG}/gallery-fe1f0b7937.webp`, alt: "Der Campingplatz Marbach von der Donau aus gesehen" },
+      { src: `${IMG}/gallery-74813ae8bb.webp`, alt: "Morgenstimmung an der Donau mit Sonnenaufgang direkt am Donau Camping Marbach" },
+      { src: `${IMG}/gallery-8d708963e8.webp`, alt: "Herbstgoldenes Panorama am Donau Camping Marbach mit Wohnmobilen an der Donau" },
       { src: `${IMG}/gallery-9c55b63c79.webp`, alt: "Sportboothafen mit Booten, im Hintergrund die Wallfahrtskirche Maria Taferl" },
     ],
   },
